@@ -1,17 +1,15 @@
 # Kanban
 
-A Kanban board to organise tasks by project, built with Angular and TypeScript. You can create tasks with priorities and deadlines, drag them between columns, and see overdue tasks and statistics.
+Team project (Angular and TypeScript): a Kanban board for organising tasks by project.
 
-This repository is a fork of rayenboughalmi202-pixel/Kanban. The project was generated with Angular CLI version 19.0.5.
+This is my fork of the team repository, rayenboughalmi202-pixel/Kanban. My part of the work was the services and data layer, the en-retard (overdue) pipe, and tests, sent as pull requests to the team repo.
 
-## How to run
+Note on branches: `main` here is mostly the Angular starting scaffold. The fuller app is on the `develop` branch and in the upstream team repository, so look there for the actual board.
+
+## Running it locally
+
 ```bash
 ng serve
 ```
-Open http://localhost:4200/ in your browser. The page reloads when you change a source file.
-Build: `ng build` (output in `dist/`). Unit tests: `ng test`.
 
-## What is inside
-- `src/` - the Angular application code
-- `public/` - static files
-- `angular.json`, `package.json`, `tsconfig.json` - project configuration
+Then open http://localhost:4200/. Build with `ng build` (output in `dist/`), unit tests with `ng test`. The project was generated with Angular CLI version 19.0.5.
